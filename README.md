@@ -91,7 +91,6 @@ Created visualizations using Matplotlib and Seaborn to identify sales patterns, 
 | Customer Type | Member customers contributed slightly more revenue. |
 | Payment Analysis | E-wallet was the most frequently used payment method. |
 | Daily Sales | 9 March 2019 recorded the highest daily revenue. |
-| Customer Rating | Food and Beverages received the highest average rating. |
 | Correlation | Quantity showed a strong positive correlation with revenue. |
 
 ## 💡 Business Insights
